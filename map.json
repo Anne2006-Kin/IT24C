@@ -1,0 +1,25 @@
+[
+    {
+        "name" : "JOLLIBEE",
+        "description" : "Fast Food Restaurant",
+        "lat" :  8.3673013,
+        "lng" : 124.8652139,
+        "img" : "https://sa.kapamilya.com/absnews/abscbnnews/media/2018/business/06/29/20180629-jollibee.jpg?ext=.jpg"
+    },
+
+    {
+        "name" : "MINUTE BURGER",
+        "description" : "Burgers",
+        "lat" :  8.3675689, 
+        "lng" : 124.8648462,
+        "img" : "https://th.bing.com/th/id/R.ddf59f9666facddd349849d6e4af3900?rik=HZCeu9BMc4eTEA&riu=http%3a%2f%2ffarm6.static.flickr.com%2f5249%2f5353810700_50977ce99a_o.gif&ehk=PjNVHrsX0OSI2whjQg0R0BgTC%2bhnzuQMBzlFw%2f5S%2bmA%3d&risl=&pid=ImgRaw&r=0"
+    },
+
+    {
+        "name" : "ANDOK'S",
+        "description" : "delicious fried chickrn and BBQ",
+        "lat" : 8.3674712, 
+        "lng" : 124.8661468,
+        "img" : "https://static.wixstatic.com/media/382e5f_3365466f78054d60a33703e19c6e7339~mv2.png/v1/fill/w_980,h_980,al_c,q_90,usm_0.66_1.00_0.01,enc_auto/382e5f_3365466f78054d60a33703e19c6e7339~mv2.png"
+    }
+]
